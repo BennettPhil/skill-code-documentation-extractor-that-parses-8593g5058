@@ -1,2 +1,27 @@
-# skill-code-documentation-extractor-that-parses-8593g5058
-Generate a structured implementation brief for: A code documentation extractor that parses source files and generates structured
+# code-documentation-extractor-that-parses-8593g5058
+
+Quickstart:
+
+```bash
+./scripts/run.sh --mode brief
+```
+
+Expected output starts with:
+
+```text
+## Idea Summary
+```
+
+Failure example:
+
+```bash
+./scripts/run.sh --mode invalid
+```
+
+Expected error:
+
+```text
+Invalid mode: invalid
+```
+
+See `tests/cases.md` and `examples/quickstart.md`.
